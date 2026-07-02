@@ -1,3 +1,5 @@
+<img width="1242" height="793" alt="image" src="https://github.com/user-attachments/assets/8b2e2980-3cfc-4e1c-afbe-535d11919064" />
+
 # Quantization Benchmark
 
 This project compares four quantization techniques:
